@@ -10,7 +10,7 @@ node_modules/
 firebase-debug.log
 firestore-debug.log
 ui-debug.log
-
+config.js
 # Environment variables
 .env
 .env.local
